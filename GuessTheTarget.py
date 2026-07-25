@@ -6,7 +6,7 @@ target=random.randint(1,100)
 while True:
     userChoice=input("Guess the target or Q to quit: ")
     if(userChoice=="q" or userChoice=="Q"):
-            break
+        break
     userChoice=int(userChoice)
     if(userChoice==target):
         print(" success :Correct guess")
